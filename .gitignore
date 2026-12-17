@@ -1,0 +1,44 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Java / Maven
+**/target/
+**/build/
+
+# Node / React
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local databases and backups
+*.sql
+*.dump
+*.bak
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.jks
+
+# Keep Flyway database migrations
+!backend/src/main/resources/db/migration/
+!backend/src/main/resources/db/migration/*.sql
